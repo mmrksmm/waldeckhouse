@@ -1,5 +1,5 @@
 # Waldeck House
-#### Video Demo:
+#### Video Demo: https://youtu.be/VJfnzklHOJg?si=RbT_Vzn9d0EQmFgO
 #### Description:
 
 *A gothic visual novel in seven days, made with [Ren'Py](https://www.renpy.org/) for CS50x.*
