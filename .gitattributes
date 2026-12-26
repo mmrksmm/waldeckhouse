@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The Ren'Py engine and its launcher are not my code, so GitHub shouldn't count them
+lib/** linguist-vendored
+renpy/** linguist-vendored
+cs50.py linguist-vendored
+cs50.sh linguist-vendored

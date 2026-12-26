@@ -4,7 +4,7 @@
 
 *A gothic visual novel in seven days, made with [Ren'Py](https://www.renpy.org/) for CS50x.*
 
-A young governess, Irene, arrives at a big, quiet house to teach Lizetta, the daughter of the widowed Frau von Waldeck. Lizetta is shy, and she doesn't speak. Over seven days the player decides how warm or how cold Irene is toward the house and the people in it. **It is a game about a warmth that is hard to tell from a trap.**
+A young governess, Irene, arrives at a big, quiet house to teach Lizetta, the daughter of the widowed Frau von Waldeck. Lizetta is shy, and she doesn't speak. Over seven days the player decides how warm or how cold Irene is toward the house and the people in it. It is a game about a warmth that is hard to tell from a trap.
 
 The story has a single ending on purpose. The choices don't change what happens. They change how it feels: the colour of the backgrounds, the music at night, the entries in Irene's diary, the lines she remembers on the last day and the final words of the game. Some of the changes only show up when you play again, because the game counts how many times it has been finished and the house "remembers" the player.
 
@@ -22,6 +22,10 @@ The game is available in **English** and **Russian**. The language is chosen on 
 | *Frau von Waldeck at the table* | *The darning mini-game (drag and drop)* |
 | ![Irene's diary](docs/screenshots/06-diary.jpg) | ![The suitcase with achievements](docs/screenshots/07-suitcase.jpg) |
 | *Irene's diary remembers your choices* | *The suitcase: achievements kept between playthroughs* |
+
+## How to run
+
+Download the repository (Code → Download ZIP) and unpack it. On Windows open `cs50.exe`, on Linux run `cs50.sh`. Nothing has to be installed, because the Ren'Py engine is included in `lib/` and `renpy/`. My own code is in `game/`.
 
 ## Features
 
@@ -62,15 +66,13 @@ The game is available in **English** and **Russian**. The language is chosen on 
 
 ## Use of AI
 
-As CS50 allows for the final project, I used AI tools, and the essence of the work is my own:
+CS50 allows AI tools in the final project, and I used two. The illustrations were generated with ChatGPT and refined by hand. Claude helped me write the "mood of the house" logic, the random lines without repeats and the name change in the dialogue history (this is also noted in `game/mechanics.rpy`). It also reviewed and simplified the code and suggested some extra lines for the script.
 
-- The illustrations were generated with ChatGPT and refined by hand.
-- An AI assistant (Claude) helped me write the "mood of the house" logic, the random lines without repeats and the name change in the dialogue history (this is also noted in `game/mechanics.rpy`). It also reviewed the code, helped me enchance and simplify it, and suggested some additional lines for the script.
-- The story, the characters, the structure of the seven days and the game design are mine.
+The story, the characters, the structure of the seven days and the game design are mine.
 
 ## Credits
 
-- **Story, script, code:** mmrksmm
+- **Story, script, code:** Iana Marina (mmrksmm)
 - **Illustrations:** generated using ChatGPT, refined by hand
 - **Music:**
   - "Greats of Far", "fin", "Jazzy Shop" by **Tim Reichert** · [tim-reichert.com](https://tim-reichert.com) ·
